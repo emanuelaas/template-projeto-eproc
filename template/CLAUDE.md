@@ -66,6 +66,6 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 **Reference Library:** If extra context is needed, use the following files, for it defined content.
 
-- `project.md` — visão geral do projecto, objectivos e arquitectura
-- `README.md` — instruções de arranque rápido
+- `project.md` — visão geral do projeto, objetivos e arquitetura
+- `README.md` — instruções de início rápido
 - `.claude/settings.local.json` — permissões pré-aprovadas para todos os tools (Bash, Edit, Write, etc.); agentes não precisam pedir autorização para operações normais
